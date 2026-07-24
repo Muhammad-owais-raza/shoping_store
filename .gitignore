@@ -1,0 +1,28 @@
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+wp-content/upgrade/
+
+# Backups
+wp-content/ai1wm-backups/
+wp-content/backups/
+
+# Environment
+wp-config.ph
+
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+error_log
+
+# OS
+.DS_Store
+Thumbs.db
+
+old-gitignore.txt
